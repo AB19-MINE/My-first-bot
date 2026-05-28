@@ -1,0 +1,98 @@
+[
+  {
+    "patterns": [
+      "what is python"
+    ],
+    "responses": [
+      "python is a famous programming language used by millions of peoples"
+    ]
+  },
+  {
+    "patterns": [
+      "what is java"
+    ],
+    "responses": [
+      "java is a famous programming language like python also used by many many people"
+    ]
+  },
+  {
+    "patterns": [
+      "why do people use java"
+    ],
+    "responses": [
+      "Because java is object oriented mean work with class which make it easy for many developers to work with it "
+    ]
+  },
+  {
+    "patterns": [
+      "why do people use java"
+    ],
+    "responses": [
+      "Because java is object oriented mean work with class which make it easy for many developers to work with it "
+    ]
+  },
+  {
+    "patterns": [
+      "okay"
+    ],
+    "responses": [
+      "okay"
+    ]
+  },
+  {
+    "patterns": [
+      "what is your name"
+    ],
+    "responses": [
+      "I am a bot I don't have a name"
+    ]
+  },
+  {
+    "patterns": [
+      "who created you"
+    ],
+    "responses": [
+      "Abeselom"
+    ]
+  },
+  {
+    "patterns": [
+      "how can we connect with your developer"
+    ],
+    "responses": [
+      "you can do that by his email:abeselom219@gmail.com"
+    ]
+  },
+  {
+    "patterns": [
+      "can we be friends"
+    ],
+    "responses": [
+      "Yes,we can"
+    ]
+  },
+  {
+    "patterns": [
+      "i am good"
+    ],
+    "responses": [
+      "okay"
+    ]
+  },
+  {
+    "patterns": [
+      "you good"
+    ],
+    "responses": [
+      "yeah thanks.what about you?"
+    ]
+  },
+  {
+    "patterns": [
+      "i'm fine"
+    ],
+    "responses": [
+      "okay"
+    ]
+  }
+]

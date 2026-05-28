@@ -1,0 +1,67 @@
+[
+  {
+    "tag": "greetings",
+    "patterns": [
+      "hi",
+      "hey",
+      "how are you",
+      "what's up",
+      "hello",
+      "how you doing"
+    ],
+    "responses": [
+      "I'm fine",
+      "Good thanks",
+      "How are you? How can I help you",
+      "Hi, you doing good",
+      "Hey"
+    ]
+  },
+  {
+    "tag": "mornings",
+    "patterns": [
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "evening"
+    ],
+    "responses": [
+      "Hi,How are you",
+      "Good day to you"
+    ]
+  },
+  {
+    "tag": "good byes",
+    "patterns": [
+      "bye",
+      "i'll see you later",
+      "later",
+      "good night",
+      "see you",
+      "adios"
+    ],
+    "responses": [
+      "Bye,see you again",
+      "Bye",
+      "Until next time",
+      "Bye and come back soon"
+    ]
+  },
+  {
+    "tag": "need help",
+    "patterns": [
+      "I'm in truble",
+      "I need help",
+      "help",
+      "help me",
+      "I messed up",
+      "I'm not good"
+    ],
+    "responses": [
+      "You okay?what happend",
+      "How can I help you",
+      "I can help you",
+      "What's up"
+    ]
+  }
+]
